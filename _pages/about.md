@@ -63,3 +63,8 @@ I am passionate about building physically plausible world models. I believe worl
 - **High-dimensional differential parameter inference in exponential family using time score matching** [paper](https://arxiv.org/abs/2410.10637) | [code](https://github.com/Leyangw/tsm)  
   Daniel James Williams, Leyang Wang, **Qizhen Ying**, Song Liu, Mladen Kolar.  
   *International Conference on Artificial Intelligence and Statistics (AISTATS), 2025, pp. 3493-3501 (PMLR).*  
+
+<span class="anchor" id="cv"></span>
+# CV
+
+📄 <a href="/files/CV_QizhenYing.pdf" target="_blank" rel="noopener">Download my CV (PDF)</a> — last updated October 2026.
