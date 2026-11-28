@@ -44,7 +44,7 @@ I am passionate about building physically plausible world models. I believe worl
 <span class="anchor" id="publications"></span>
 # Publications
 
-- **NEXUS: Neural Energy Fields for Physically Consistent Contact-Rich 3D Object Dynamics** [paper](https://arxiv.org/abs/2606.15015)  
+- **NEXUS: Neural Energy Fields for Physically Consistent Contact-Rich 3D Object Dynamics** [paper](https://arxiv.org/abs/2606.15015) | [code](https://github.com/StephenYing/NEXUS) | [website](https://stephenying.github.io/NEXUS-project/)  
   **Qizhen Ying**, Guangming Wang, Yangchen Pan, Victor Adrian Prisacariu, Yixiong Jing.  
   *Advances in Neural Information Processing Systems (NeurIPS), 2026.*  
 
