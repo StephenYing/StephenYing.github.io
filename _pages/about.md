@@ -45,7 +45,7 @@ I am passionate about building physically plausible world models. I believe worl
 # Publications
 
 - **NEXUS: Neural Energy Fields for Physically Consistent Contact-Rich 3D Object Dynamics** [paper](https://arxiv.org/abs/2606.15015) | [code](https://github.com/StephenYing/NEXUS) | [website](https://stephenying.github.io/NEXUS-project/)  
-  **Qizhen Ying**, Guangming Wang, Yangchen Pan, Victor Adrian Prisacariu, Yixiong Jing.  
+  **Qizhen Ying**, Guangming Wang, Yangchen Pan, Victor Adrian Prisacariu, Brian Sheil, Yixiong Jing.  
   *Advances in Neural Information Processing Systems (NeurIPS), 2026.*  
 
 - **Temporal Difference Learning for Diffusion Models** [paper](https://arxiv.org/abs/2606.15048) | [code](https://github.com/StephenYing/Temporal_Difference_Learning_for_Diffusion_Models)  
