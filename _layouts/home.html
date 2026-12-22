@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    {% include seo.html %}
+    <link rel="preload" href="/assets/fonts/schibsted-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/assets/css/home.css">
+    <link rel="apple-touch-icon" sizes="180x180" href="/images/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/images/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/images/favicon-16x16.png">
+  </head>
+  <body>
+    <header class="top">
+      <div>
+        <a class="name" href="/">{{ site.author.name }}</a>
+        <p>DPhil student, {{ site.author.employer }}</p>
+      </div>
+      <nav aria-label="Main">
+        {% for link in site.data.navigation.main %}<a href="{{ link.url }}">{{ link.title }}</a>
+        {% endfor %}
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="about-me">
+        <div>
+          <h1>{{ page.greeting }}</h1>
+          {{ content }}
+          <div class="buttons">
+            <a href="mailto:{{ site.author.email }}">Email <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M1 3h14v1.2L8 8.6 1 4.200zM1 5.900V13h14V5.900l-7 4.400z"/></svg></a>
+            <a href="https://github.com/{{ site.author.github }}">GitHub <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C3.580 0 0 3.580 0 8c0 3.540 2.290 6.530 5.470 7.590.4.070.55-.17.55-.38 0-.19-.01-.82-.01-1.490-2.010.37-2.530-.49-2.690-.94-.09-.23-.48-.94-.82-1.130-.28-.15-.68-.52-.01-.53.63-.01 1.080.58 1.230.82.72 1.210 1.870.87 2.330.66.07-.52.28-.87.51-1.070-1.780-.2-3.640-.89-3.640-3.950 0-.87.31-1.590.82-2.150-.08-.2-.36-1.020.08-2.120 0 0 .67-.21 2.200.82.64-.18 1.320-.27 2-.27s1.360.09 2 .27c1.530-1.040 2.200-.82 2.200-.82.44 1.100.16 1.920.08 2.120.51.56.82 1.270.82 2.150 0 3.070-1.870 3.750-3.650 3.950.29.25.54.73.54 1.480 0 1.070-.01 1.930-.01 2.200 0 .21.15.46.55.38A8.010 8.010 0 0 0 16 8c0-4.420-3.580-8-8-8z"/></svg></a>
+            <a href="{{ site.author.googlescholar | escape }}">Scholar <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M8 1.500 0 6l8 4.500L14.500 6.850V12H16V6zM3 9v3c1.300 1.600 3 2.300 5 2.300s3.700-.7 5-2.300V9l-5 2.800z"/></svg></a>
+            <a href="/files/CV_QizhenYing.pdf">CV <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M3 0h6.500L13 3.500V16H3zm2 6v1.200h6V6zm0 2.700v1.200h6V8.700zm0 2.700v1.200h4v-1.200z"/></svg></a>
+          </div>
+        </div>
+        <img src="/images/profile-home.jpg" width="240" height="240" alt="{{ site.author.name }}">
+      </section>
+
+      <section id="publications">
+        <h2>Publications</h2>
+        <div class="tabs">
+          <input type="radio" name="papers" id="selected" checked><label for="selected">Selected Papers</label>
+          <input type="radio" name="papers" id="all"><label for="all">All Papers</label>
+          <div class="papers">
+            {% for paper in site.data.publications %}
+            <article class="paper{% unless paper.highlight %} other{% endunless %}">
+              <a class="thumb" href="{{ paper.image }}" title="View full size"><img src="{{ paper.image }}" alt="{{ paper.alt }}"></a>
+              <div>{% include paper-text.html %}</div>
+            </article>
+            {% endfor %}
+            <p class="note">* Equal contribution</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="news">
+        <h2>News</h2>
+        <dl>{% for item in site.data.news %}<dt>{{ item.date }}</dt><dd>{{ item.text | markdownify | remove: "<p>" | remove: "</p>" }}</dd>{% endfor %}</dl>
+      </section>
+
+      <section id="educations">
+        <h2>Education</h2>
+        <dl>{% for item in site.data.education %}<dt>{{ item.date }}</dt><dd>{{ item.text }}</dd>{% endfor %}</dl>
+      </section>
+    </main>
+
+    <footer>
+      <p>{{ site.author.bio }}</p>
+      <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>
+    </footer>
+
+    {% include analytics.html %}
+  </body>
+</html>

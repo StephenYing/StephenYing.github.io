@@ -1,0 +1,57 @@
+# Homepage publications, newest first.
+# highlight: true  -> shown under "Selected Papers". Every paper is shown under "All Papers".
+
+- title: "NEXUS: Neural Energy Fields for Physically Consistent Contact-Rich 3D Object Dynamics"
+  authors: "**Qizhen Ying**, Guangming Wang, Yangchen Pan, Victor Adrian Prisacariu, Brian Sheil, Yixiong Jing"
+  venue: NeurIPS
+  year: 2026
+  highlight: true
+  summary: "Models contact-rich 3D object motion with learned energy and dissipation fields, for physically consistent long rollouts."
+  image: /images/papers/nexus.jpg
+  alt: "NEXUS overview: a 3D scene becomes structural and contact graphs, learned energy and dissipation terms give the forces, and an integrator rolls the motion out"
+  links:
+    - { name: Paper, url: "https://arxiv.org/abs/2606.15015" }
+    - { name: Website, url: "https://stephenying.github.io/NEXUS-project/" }
+    - { name: Code, url: "https://github.com/StephenYing/NEXUS" }
+
+- title: "Temporal Difference Learning for Diffusion Models"
+  authors: "**Qizhen Ying**, Yangchen Pan, Victor Adrian Prisacariu, Junfeng Wen"
+  venue: ICML
+  year: 2026
+  highlight: true
+  summary: "A temporal difference objective that keeps diffusion models consistent across time steps, improving few-step sampling."
+  image: /images/papers/td-diffusion.png
+  alt: "Overview figure: the drift of the model is matched to the true diffusion drift between two time steps"
+  links:
+    - { name: Paper, url: "https://arxiv.org/abs/2606.15048" }
+    - { name: Code, url: "https://github.com/StephenYing/Temporal_Difference_Learning_for_Diffusion_Models" }
+
+- title: "ActionReasoning: Robot Action Reasoning in 3D Space with LLM for Robotic Brick Stacking"
+  authors: "Guangming Wang\\*, **Qizhen Ying**\\*, Yixiong Jing, Olaf Wysocki, Brian Sheil"
+  venue: ICRA
+  year: 2026
+  image: /images/papers/actionreasoning.jpg
+  alt: "ActionReasoning overview: scene and goal inputs, multi-agent LLM planning, robot execution, and world model update"
+  links:
+    - { name: Paper, url: "https://arxiv.org/abs/2602.21161" }
+
+- title: "Missing data imputation by reducing mutual information with rectified flows"
+  authors: "Jiahao Yu, **Qizhen Ying**, Leyang Wang, Ziyue Jiang, Song Liu"
+  venue: NeurIPS
+  year: 2025
+  image: /images/papers/miri.png
+  alt: "Schematic of the sequential imputation algorithm"
+  links:
+    - { name: Paper, url: "https://arxiv.org/abs/2505.11749" }
+    - { name: Website, url: "https://yujhml.github.io/projects/MIRI/" }
+    - { name: Code, url: "https://github.com/yujhml/MIRI-Imputation" }
+
+- title: "High-dimensional differential parameter inference in exponential family using time score matching"
+  authors: "Daniel James Williams, Leyang Wang, **Qizhen Ying**, Song Liu, Mladen Kolar"
+  venue: AISTATS
+  year: 2025
+  image: /images/papers/time-score-matching.png
+  alt: "Estimated differential parameters over time, SparTSM compared with Loggle"
+  links:
+    - { name: Paper, url: "https://arxiv.org/abs/2410.10637" }
+    - { name: Code, url: "https://github.com/Leyangw/tsm" }

@@ -1,16 +1,16 @@
 # main links links
 main:
-  - title: "About Me"
+  - title: "About"
     url: "/#about-me"
-
-  - title: "News"
-    url: "/#news"
 
   - title: "Publications"
     url: "/#publications"
 
-  - title: "Educations"
+  - title: "News"
+    url: "/#news"
+
+  - title: "Education"
     url: "/#educations"
 
   - title: "CV"
-    url: "/#cv"
+    url: "/files/CV_QizhenYing.pdf"

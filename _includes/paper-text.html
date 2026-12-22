@@ -1,0 +1,5 @@
+<h3>{{ paper.title }}</h3>
+<p class="authors">{{ paper.authors | markdownify | remove: "<p>" | remove: "</p>" }}</p>
+<p><strong>{{ paper.venue }}</strong> {{ paper.year }}</p>
+{% if paper.summary %}<p class="summary">{{ paper.summary }}</p>{% endif %}
+<p class="links">{% for link in paper.links %}<a href="{{ link.url }}">{{ link.name }}</a> {% endfor %}</p>
